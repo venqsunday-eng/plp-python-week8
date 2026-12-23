@@ -1,0 +1,41 @@
+PERSONAL MINI-TOOLKIT PLAN
+==========================
+
+Project name: Personal Mini-Toolkit
+Main goal: Build a small menu-driven Python program that groups useful everyday tools in one place.
+
+TOOL 1: Grade Checker
+Description: Ask the user for a score from 0 to 100, validate the range, and show the matching grade.
+Exact menu text: "1. Grade Checker"
+Concepts used: input(), float conversion, if/elif/else conditionals, comparison operators, f-strings.
+
+TOOL 2: Number Analyzer
+Description: Ask how many numbers the user wants to enter, collect them in a loop, then display the total, average, largest number, and smallest number.
+Exact menu text: "2. Number Analyzer"
+Concepts used: for loop, range(), mutable list, append(), sum(), min(), max(), f-strings, input validation.
+
+TOOL 3: Shopping List
+Description: Let the user add items, view the current list, and remove an item by its number. The list stays available while the program is running.
+Exact menu text: "3. Shopping List"
+Concepts used: mutable list, append(), pop(), while loop, for loop, if/elif/else, f-strings.
+
+TOOL 4: Mini Calculator
+Description: Ask for two numbers and an operation, then calculate addition, subtraction, multiplication, or division. Division by zero is handled safely.
+Exact menu text: "4. Mini Calculator"
+Concepts used: input(), float conversion, if/elif/else, arithmetic operators, error handling, f-strings.
+
+MAIN MENU
+---------
+1. Grade Checker
+2. Number Analyzer
+3. Shopping List
+4. Mini Calculator
+5. Quit
+
+PROGRAM FLOW
+------------
+- Display a welcome message and the numbered menu.
+- Keep showing the menu inside a while loop until the user selects 5. Quit.
+- Use if/elif/else to route the selected menu option to the correct tool.
+- Display a friendly message for an invalid menu choice and continue running.
+- Display a goodbye message when the user chooses to quit.
